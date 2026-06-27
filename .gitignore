@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# dependencies
+node_modules
+
+# secrets
+.env
+
+# local database (SQLite) + sidecar files
+memory.db
+memory.db-*
+
+# generated Prisma client
+/src/generated/prisma
+
+# build output
+dist

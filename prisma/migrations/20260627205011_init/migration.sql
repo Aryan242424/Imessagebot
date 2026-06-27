@@ -1,0 +1,11 @@
+-- CreateTable
+CREATE TABLE "Meal" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "user" TEXT NOT NULL,
+    "description" TEXT NOT NULL,
+    "kcal" REAL NOT NULL,
+    "protein" INTEGER NOT NULL,
+    "carbs" INTEGER NOT NULL,
+    "fat" INTEGER NOT NULL,
+    "loggedAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
